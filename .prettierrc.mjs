@@ -1,3 +1,3 @@
-import config from '#pkg/config/prettier-config/index.js';
+import config from '#pkg/config/prettier-config';
 
 export default config;

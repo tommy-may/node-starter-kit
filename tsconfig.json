@@ -1,5 +1,5 @@
 {
-  "extends": "./packages/config/tsconfig.base",
+  "extends": "./packages/config/typescript-config/tsconfig.base",
   "compilerOptions": {
     // File Layout
     "rootDir": "./",
@@ -7,8 +7,9 @@
 
     // Path Alias
     "paths": {
-      "#pkg/*": ["./packages/*"],
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+
+      "#pkg/*": ["./packages/*"]
     }
   },
   "tsc-alias": {

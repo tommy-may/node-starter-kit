@@ -16,6 +16,13 @@ const defaultConfig = [
   js.configs.recommended,
   tseslint.configs.recommendedTypeChecked,
   {
+    languageOptions: {
+      parserOptions: {
+        projectService: true,
+      },
+    },
+  },
+  {
     rules: {
       'no-console': [
         'error',
@@ -91,8 +98,9 @@ const perfectionistConfig = [
             'react',
             'type-import',
             ['value-builtin', 'value-external'],
+            'type-internal-packages',
+            'value-internal-packages',
             'type-internal',
-            'value-internal-pkg',
             'value-internal',
             ['type-parent', 'type-sibling', 'type-index'],
             ['value-parent', 'value-sibling', 'value-index'],
@@ -105,8 +113,13 @@ const perfectionistConfig = [
               elementNamePattern: ['^react$', '^react-.+'],
             },
             {
-              groupName: 'value-internal-pkg',
-              elementNamePattern: '^#pkg/.+',
+              selector: 'type',
+              groupName: 'type-internal-packages',
+              elementNamePattern: ['^#pkg/.+', '^@pkg/.+'],
+            },
+            {
+              groupName: 'value-internal-packages',
+              elementNamePattern: ['^#pkg/.+', '^@pkg/.+'],
             },
           ],
           environment: 'node',

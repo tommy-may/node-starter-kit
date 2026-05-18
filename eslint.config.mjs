@@ -1,12 +1,3 @@
-import { defineExtraConfig } from '#pkg/config/eslint-config/index.js';
+import config from '#pkg/config/eslint-config';
 
-export default defineExtraConfig([
-  {
-    languageOptions: {
-      parserOptions: {
-        projectService: true,
-        tsconfigRootDir: import.meta.dirname,
-      },
-    },
-  },
-]);
+export default config;

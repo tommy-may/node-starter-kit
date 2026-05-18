@@ -16,6 +16,9 @@
     // Latest Features
     "allowJs": true,
 
+    // Bundler Mode
+    "moduleResolution": "bundler",
+
     // Other Outputs
     "sourceMap": true,
     "declaration": true,
@@ -23,9 +26,6 @@
 
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
-
-    // Bundler mode
-    "moduleResolution": "bundler",
 
     // Style Options
     "noImplicitOverride": true,

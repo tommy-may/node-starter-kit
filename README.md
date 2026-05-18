@@ -6,8 +6,8 @@ Follow these steps to set up the project locally on your machine.
 
 Make sure you have the following installed on your machine:
 
-- [Node.js](https://github.com/nvm-sh/nvm) — JavaScript runtime
-- [pnpm](https://pnpm.io/) - Node Package manager
+- [Node.js](https://github.com/nvm-sh/nvm) — JavaScript Runtime
+- [pnpm](https://pnpm.io/) - Package Manager
 
 ### Installation
 
